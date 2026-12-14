@@ -62,5 +62,6 @@ void display_comerror(char *error);
 Status check_brackets(bracket *stk,int top);
 int is_match(char open, char close);
 Status is_suffix(char *str);
+void display_help(void);
 
 #endif
